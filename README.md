@@ -141,6 +141,10 @@ Every entry in this list of best ai data labs was assessed against these criteri
 - **Best for:** Computer vision and data annotation with strong QA and ethical sourcing
 - **Consider:** Managed-service model; less suited to quick self-serve experiments.
 
+### Honorable Mentions
+
+- **[Adaption](https://adaptionlabs.ai/)** — Adaption's Adaptive Data is a self-serve platform for post-training data: it generates SFT-ready datasets from a prompt (Invent), and adapts and optimizes existing data into model-ready datasets, including expanding, translating, or localizing rows. A fit when you want to build or improve a dataset with software before or alongside a human data lab.
+
 ## How to Choose the Best AI Data Labs
 
 | If you need... | Start with |
